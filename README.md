@@ -6,7 +6,7 @@
 [![License](http://img.shields.io/badge/license-MIT-brightgreen.svg?style=flat)](LICENSE.md)
 [![DOI](https://zenodo.org/badge/143748865.svg)](https://zenodo.org/badge/latestdoi/143748865)
 
-A python wrapper for [OpenJTalk](http://open-jtalk.sp.nitech.ac.jp/).
+A python wrapper for [OpenJTalk](https://open-jtalk.sourceforge.net/).
 
 The package consists of two core components:
 
